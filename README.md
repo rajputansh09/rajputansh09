@@ -32,9 +32,9 @@ A multi-tenant ISO certification platform I founded. It generates each standard'
 <td width="50%" valign="top">
 <a href="https://www.anshrajput.com/#certcanada"><img src="assets/certcanada.gif" alt="CertCanada case study showing what search engines could read before and after the move to server rendering" width="100%"></a>
 <h3><a href="https://certcanada.ca">CertCanada</a></h3>
-The 29-page platform an ISO consultancy runs on. Moving it from React and Vite to Next.js server rendering grew its search-indexed pages from 19 to 29, and self-serve booking on the Google Calendar API replaced scheduling emails.
+The 32-page platform an ISO consultancy runs on. Moving it from React and Vite to Next.js server rendering grew its search-indexed pages by 53%, self-serve booking on the Google Calendar API replaced scheduling emails, and I migrated the site and API to Cloudflare Workers and Neon Postgres with zero data loss.
 <br><br>
-<sub><b>Next.js · Express · PostgreSQL · Google Calendar API · JWT</b></sub>
+<sub><b>Next.js · Express · Neon Postgres · Cloudflare Workers · Google Calendar API</b></sub>
 <br>
 <a href="https://certcanada.ca">Live site</a> · <a href="https://www.anshrajput.com/#certcanada">Case study</a>
 </td>
@@ -47,7 +47,7 @@ A psychotherapy practice's site, live in 3 Ontario cities. Every inquiry reaches
 <br><br>
 <sub><b>Node.js · Express · Google Business Profile</b></sub>
 <br>
-<a href="https://twishcare.ca">Live site</a> · <a href="https://github.com/rajputansh09/project_TWISH">Code</a> · <a href="https://www.anshrajput.com/#twish">Case study</a>
+<a href="https://twishcare.ca">Live site</a> · <a href="https://www.anshrajput.com/#twish">Case study</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://www.anshrajput.com"><img src="assets/duel.gif" alt="The green dragon Dravoxus and the red dragon Balerian dueling with fire over the skills section" width="100%"></a>
@@ -56,7 +56,7 @@ My portfolio, built from scratch. Two dragons with their own steering, fire and 
 <br><br>
 <sub><b>Next.js 16 · React 19 · TypeScript · Canvas 2D · Vercel</b></sub>
 <br>
-<a href="https://www.anshrajput.com">Live site</a> · <a href="https://github.com/rajputansh09/anshrajput.com">Code</a>
+<a href="https://www.anshrajput.com">Live site</a>
 </td>
 </tr>
 </table>
@@ -136,9 +136,9 @@ Every clip below is a bot playing the real game on my site. Open one and take ov
 |---|---|
 | **Languages** | TypeScript, JavaScript, C, C++, Python, Java, Kotlin, SQL |
 | **Web** | Next.js, React, Node.js, Express, Tailwind CSS |
-| **Data and services** | PostgreSQL, Supabase, Firebase, Stripe, Resend, Google Calendar API |
+| **Data and services** | PostgreSQL, Neon, Supabase, Firebase, Stripe, Resend, Google Calendar API |
 | **Games** | Unreal Engine 5, C++, Canvas 2D, Web Audio |
-| **Tools** | Git, GitHub Actions, Docker, Linux, Playwright, Vercel |
+| **Tools** | Git, GitHub Actions, Docker, Linux, Playwright, Cloudflare Workers, Vercel, Railway |
 
 </details>
 
